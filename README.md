@@ -17,8 +17,9 @@
 | Windows 新引擎 | `engine-win-x64-v<版本>` | [tools/build/next](https://github.com/ModAVD/ModAVD/blob/main/tools/build/next/README.md) |
 | Windows 窗口程序 | `window-win-x64-v<版本>` | [tools/build](https://github.com/ModAVD/ModAVD/blob/main/tools/build/README.md) |
 | Linux、macOS 窗口程序 | `window-linux-x64-v<版本>`、`window-macos-arm64-v<版本>` | 还没有。CI 编得了就不放这里 |
+| Linux、macOS 整包 | `package-linux-x64-v<版本>`、`package-macos-arm64-v<版本>` | 还没有。交什么、怎么自查和登记见 [Linux 和 macOS 整包](https://github.com/ModAVD/ModAVD/blob/main/tools/pubrel/README.md#linux-和-macos-整包)。CI 打得了就不放这里 |
 
-`<版本>` 是编它时对应的整包版本号。没有重编就不发新的，后面的整包接着用旧 tag。
+`<版本>` 是编它时对应的整包版本号。没有重编就不发新的，后面的整包接着用旧 tag。整包例外：`<版本>` 就是它要跟着发的那一版，每版按新版本号重打。
 
 ## 一个 Release 里有什么
 
@@ -30,6 +31,8 @@
    - 许可证，和对应源码从哪里下载。
 
 别人照着说明要能重新编一遍。
+
+Linux、macOS 整包的 Release 里只放整包和源码包两个文件，不用清单和 `SHA256SUMS.txt`；说明照样写清。
 
 ## 怎么发
 

@@ -17,8 +17,9 @@ There is nothing here for everyday use. Download the package from the [ModAVD re
 | New engine for Windows | `engine-win-x64-v<version>` | [tools/build/next](https://github.com/ModAVD/ModAVD/blob/main/tools/build/next/README.en.md) |
 | Window program for Windows | `window-win-x64-v<version>` | [tools/build](https://github.com/ModAVD/ModAVD/blob/main/tools/build/README.en.md) |
 | Window program for Linux and macOS | `window-linux-x64-v<version>`, `window-macos-arm64-v<version>` | None yet, and none if CI can build it |
+| Whole package for Linux and macOS | `package-linux-x64-v<version>`, `package-macos-arm64-v<version>` | None yet, and none if CI can build it. What to hand over, how to check it and how to register it: [Linux and macOS packages](https://github.com/ModAVD/ModAVD/blob/main/tools/pubrel/README.en.md#linux-and-macos-packages) |
 
-`<version>` is the package version the build was made for. Without a rebuild there is no new release: later packages keep using the old tag.
+`<version>` is the package version the build was made for. Without a rebuild there is no new release: later packages keep using the old tag. Whole packages are the exception: `<version>` is the release they ship with, and each release needs one built under its own version.
 
 ## What a release contains
 
@@ -30,6 +31,8 @@ There is nothing here for everyday use. Download the package from the [ModAVD re
    - the licenses, and where to download the corresponding source.
 
 Someone else must be able to repeat the build from the notes.
+
+A release with a whole package for Linux or macOS holds just two files, the package and its sources, without a manifest or `SHA256SUMS.txt`. The notes are the same.
 
 ## How to publish one
 
